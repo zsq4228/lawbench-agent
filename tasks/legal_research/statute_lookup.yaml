@@ -1,4 +1,4 @@
-# CounselBench Task: Statute Lookup
+# LawBench-Agent Task: Statute Lookup
 # Category: Legal Research
 # Tests: Can the agent find and correctly cite relevant statutes?
 
