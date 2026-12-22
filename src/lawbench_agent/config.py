@@ -11,6 +11,7 @@ from typing import Literal
 REPO_ROOT = Path(__file__).resolve().parent.parent.parent
 TASKS_DIR = REPO_ROOT / "tasks"
 DATA_DIR = Path(__file__).resolve().parent / "data"
+STATIC_QUESTIONS_DIR = REPO_ROOT / "questions"
 
 # Evaluation defaults
 DEFAULT_SEED = 42
